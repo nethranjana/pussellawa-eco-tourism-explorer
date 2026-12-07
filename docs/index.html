@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="../">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101916">
+  <meta name="description" content="A research-based sustainable tourism and Web-GIS platform exploring Pussellawa's hill-country landscapes, visitor resources and geospatial research." />
+  <title>Pussellawa | Hill Country, in Many Layers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Pussellawa, home"><span class="brand-mark">P<span>.</span></span><span class="brand-name">PUSSELLAWA <small>FIELD GUIDE · SUSTAINABLE TOURISM</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#attractions">Attractions</a><a href="#directory">Directory</a><a href="#webgis">Web-GIS</a><a href="#routes">Routes</a><a href="#research">Research</a>
+      <a class="nav-cta" href="#frotoft">Frotoft 3D <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" role="img" aria-label="Misty green highlands in Sri Lanka"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> CENTRAL HIGHLANDS · SRI LANKA</p>
+        <h1>A landscape<br>of <em>many journeys.</em></h1>
+        <p class="hero-copy">Discover Pussellawa through its landscapes, local places and the research shaping a more thoughtful way to visit.</p>
+        <div class="hero-actions"><a class="button button-light" href="#explore">Explore the region <span>↘</span></a><a class="text-link" href="#research">Inside the research <span>↗</span></a></div>
+        <div class="hero-note"><span class="pulse-dot"></span> A living research platform <span class="note-divider">/</span> Geography Special Degree · University of Colombo</div>
+      </div>
+      <div class="hero-side-label">CENTRAL HIGHLANDS <span>·</span> SRI LANKA</div>
+      <div class="hero-bottom"><span>01 — LANDSCAPE</span><span class="scroll-cue">SCROLL TO EXPLORE <b>↓</b></span><span>UP COUNTRY · SRI LANKA</span></div>
+    </section>
+
+    <section class="intro-band" aria-label="About this platform">
+      <div class="intro-label">A RESEARCH-LED FIELD GUIDE</div>
+      <p>Where <strong>geography meets the journey</strong> — connecting visitor places, access, terrain and sustainable tourism planning across Pussellawa.</p>
+      <span class="intro-index">UOC / 2026</span>
+    </section>
+
+    <section class="section explore-section" id="explore">
+      <div class="section-heading"><div><p class="eyebrow dark"><span class="eyebrow-line"></span> THE REGION</p><h2>Explore the <em>landscape.</em></h2></div><p class="section-deck">A highland setting shaped by tea country, mountain viewpoints, waterfalls and the routes that connect them.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large"><img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1500&q=85" alt="Mountain ridges in Sri Lanka's central highlands" loading="lazy"><div class="image-vignette"></div><div class="feature-meta"><span>01 / LANDSCAPE</span><span>HIGHLAND VIEWS</span></div><div class="feature-copy"><p>THE HILL COUNTRY</p><h3>Ridges, mist<br>& tea landscapes.</h3><a href="#webgis">See the spatial story <b>↗</b></a></div></article>
+        <article class="feature-card"><img src="https://images.unsplash.com/photo-1606293926075-69a00dbfde81?auto=format&fit=crop&w=1000&q=85" alt="A waterfall cascading through lush tropical forest" loading="lazy"><div class="image-vignette"></div><div class="feature-meta"><span>02 / WATER</span><span>RAMBODA AREA</span></div><div class="feature-copy"><p>WATER & FOREST</p><h3>Waterfalls<br>in the highlands.</h3><a href="#directory">Explore the directory <b>↗</b></a></div></article>
+        <article class="feature-card"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=85" alt="Green mountain slopes beneath a cloudy sky" loading="lazy"><div class="image-vignette"></div><div class="feature-meta"><span>03 / PLACE</span><span>PUSSELLAWA REGION</span></div><div class="feature-copy"><p>PEOPLE & PLACE</p><h3>Many layers.<br>One region.</h3><a href="#research">How we study place <b>↗</b></a></div></article>
+      </div>
+      <p class="image-note">Illustrative landscape photography. Site locations and analytical boundaries are shown only in verified project GIS outputs.</p>
+    </section>
+
+    <section class="section attractions-section" id="attractions">
+      <div class="section-heading"><div><p class="eyebrow dark"><span class="eyebrow-line"></span> SELECTED PLACES & ACTIVITIES</p><h2>Find an <em>attraction.</em></h2></div><p class="section-deck">Explore the 97 selected attraction and tourism-activity points. Each record links to the matching master inventory entry by its project UID.</p></div>
+      <div class="data-toolbar"><label class="search-field"><span>Search selected places</span><input id="attractionSearch" type="search" placeholder="Name, category or activity" autocomplete="off"></label><label class="filter-field"><span>Category</span><select id="attractionCategory"><option value="">All categories</option></select></label><span class="result-count" id="attractionCount">Loading selected attractions…</span></div>
+      <div class="directory-list attraction-list" id="attractionList" aria-live="polite"></div><div class="list-pagination" id="attractionPagination"></div>
+    </section>
+
+    <section class="resource-band" id="directory">
+      <div class="resource-copy"><p class="eyebrow"><span class="eyebrow-line"></span> PLACES & SERVICES</p><h2>A directory built<br>from <em>local detail.</em></h2><p>The working tourism-resource inventory brings mapped visitor places and supporting services into one structured directory.</p><a class="button button-outline" href="#inventory">Browse the resource types <span>↘</span></a></div>
+      <div class="resource-visual"><div class="resource-orbit orbit-one"></div><div class="resource-orbit orbit-two"></div><div class="resource-core">7<span>A</span></div><div class="orbit-label label-one">STAY <span>↗</span></div><div class="orbit-label label-two">TASTE <span>↗</span></div><div class="orbit-label label-three">VISIT <span>↗</span></div><div class="orbit-label label-four">CONNECT <span>↗</span></div><div class="resource-caption">A STRUCTURED TOURISM RESOURCE INVENTORY</div></div>
+    </section>
+
+    <section class="section inventory-section" id="inventory">
+      <div class="section-heading"><div><p class="eyebrow dark"><span class="eyebrow-line"></span> 7A RESOURCE DIRECTORY</p><h2>Find your kind<br>of <em>place.</em></h2></div><p class="section-deck">Browse the working inventory by resource type. The source table and mapped records will appear here once connected.</p></div>
+      <div class="inventory-status"><span class="status-mark">i</span><p><strong>Inventory dataset not connected yet.</strong> The working master contains 381 records (as of 5 December 2026), individually location/name-checked against Google Maps. This does not confirm current operation, visitor access or on-site conditions.</p><span class="status-badge">DATA LINK PENDING</span></div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Accommodation"><span class="cat-number">01</span><span class="cat-icon">⌂</span><span class="cat-title">Accommodation</span><span class="cat-foot">STAY · EXPLORE <b>↗</b></span></button>
+        <button class="category-card" data-category="Amenities"><span class="cat-number">02</span><span class="cat-icon">⌖</span><span class="cat-title">Amenities</span><span class="cat-foot">LOCAL SERVICES <b>↗</b></span></button>
+        <button class="category-card" data-category="Food & Beverage"><span class="cat-number">03</span><span class="cat-icon">◒</span><span class="cat-title">Food & beverage</span><span class="cat-foot">TASTE · GATHER <b>↗</b></span></button>
+        <button class="category-card" data-category="Tourist Attraction"><span class="cat-number">04</span><span class="cat-icon">✳</span><span class="cat-title">Attractions</span><span class="cat-foot">PLACES TO VISIT <b>↗</b></span></button>
+        <button class="category-card" data-category="Viewpoint"><span class="cat-number">05</span><span class="cat-icon">⌁</span><span class="cat-title">Viewpoints</span><span class="cat-foot">LOOK OUTWARD <b>↗</b></span></button>
+        <button class="category-card" data-category="Parking"><span class="cat-number">06</span><span class="cat-icon">P</span><span class="cat-title">Parking</span><span class="cat-foot">ARRIVE · CONTINUE <b>↗</b></span></button>
+      </div>
+      <div class="directory-results" id="directoryResults" aria-live="polite"><span>SELECT A RESOURCE TYPE TO FILTER THE CONNECTED INVENTORY</span><span>0 RECORDS LOADED</span></div>
+    </section>
+
+    <section class="webgis-section" id="webgis">
+      <div class="section webgis-inner"><div class="webgis-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> INTERACTIVE WEB-GIS</p><h2>See tourism<br><em>in its terrain.</em></h2></div><p>Explore how mapped resources relate to roads, land cover and terrain. GIS layers will be enabled when the verified project exports are connected.</p></div>
+        <div class="map-shell"><div class="map-topbar"><div><span class="map-live-dot"></span><strong>PUSSELLAWA STUDY REGION</strong><small>RESEARCH WEB-GIS</small></div><button class="map-action" id="mapInfo">LAYER GUIDE <span>＋</span></button></div>
+          <div class="map-canvas" id="mapCanvas"><div class="contour contour-a"></div><div class="contour contour-b"></div><div class="contour contour-c"></div><div class="map-grid-lines"></div><div class="map-watermark">FIELD<br><em>MAP</em></div><div class="map-empty"><span class="map-symbol">⌖</span><strong>Verified GIS layers are being prepared.</strong><p>The map will display project data after the study boundary, resource points and analysis rasters are connected. No sample markers or invented coordinates are shown.</p><span class="map-scale">GEOSPATIAL VIEW · DATA LINK PENDING</span></div><div class="map-coordinates">STUDY AREA · NOT TO SCALE</div><div class="map-compass">N<br><span>↑</span></div><div class="map-zoom"><button aria-label="Zoom in" disabled>＋</button><button aria-label="Zoom out" disabled>−</button></div></div>
+          <div class="layer-tray"><span class="layer-tray-title">PLANNED LAYERS</span><label><input type="checkbox" disabled><i class="layer-chip chip-points"></i> Resource inventory</label><label><input type="checkbox" disabled><i class="layer-chip chip-lines"></i> Road network</label><label><input type="checkbox" disabled><i class="layer-chip chip-slope"></i> Terrain & slope</label><label><input type="checkbox" disabled><i class="layer-chip chip-land"></i> Land cover</label><label><input type="checkbox" disabled><i class="layer-chip chip-hazard"></i> Hazard screening</label><span class="layers-pending">GIS EXPORTS PENDING</span></div>
+        </div>
+        <div class="map-footnote"><span><b>Research integrity</b> · map extent, symbology, coordinates and layer metadata will come from the validated GIS project.</span><a href="#research">View the research workflow ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section routes-section" id="routes">
+      <div class="section-heading"><div><p class="eyebrow dark"><span class="eyebrow-line"></span> SUGGESTED ROUTES</p><h2>Follow the <em>landscape.</em></h2></div><p class="section-deck">Explore route ideas grounded in selected study locations. These concepts do not represent measured travel times or confirmed visitor access.</p></div>
+      <div class="route-layout"><div class="route-photo"><img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1300&q=85" alt="A path through a green forest" loading="lazy"><div class="route-tag">ROUTE CONCEPTS · UNDER REVIEW</div></div><div class="route-list" id="routeList">
+        <button class="route-option active" data-route="highland"><span class="route-index">01</span><span><strong>Highland viewpoints</strong><small>Peacock Hill · Chariot Path</small></span><span class="route-mark">+</span></button>
+        <button class="route-option" data-route="water"><span class="route-index">02</span><span><strong>Water & mountain corridor</strong><small>Ramboda Falls · Peacock Hill</small></span><span class="route-mark">+</span></button>
+        <button class="route-option" data-route="all"><span class="route-index">03</span><span><strong>Three-site study circuit</strong><small>Peacock Hill · Chariot Path · Ramboda Falls</small></span><span class="route-mark">+</span></button>
+        <div class="route-detail" id="routeDetail"><p class="route-label">CONCEPT 01 · PLACE SEQUENCE ONLY</p><p>Selected research sites are grouped as a visitor journey concept. Network routing, road conditions, access, durations and carrying capacity are not calculated here.</p><a href="#webgis">See GIS data status <b>↗</b></a></div></div></div>
+      <p class="route-disclaimer">Planning concept only. Confirm site access, safety and local guidance before visiting. No road geometry or travel-time estimates are implied.</p>
+    </section>
+
+    <section class="sustainability-section" id="sustainable">
+      <div class="section sustain-inner"><div><p class="eyebrow"><span class="eyebrow-line"></span> SUSTAINABLE TOURISM</p><h2>Care for place.<br><em>Learn as we go.</em></h2><p class="sustain-deck">A responsible tourism future begins with understanding what is here, how places connect and where careful planning is needed.</p><a class="text-link" href="#research">How this study approaches sustainability <span>↗</span></a></div><div class="sustain-points"><article><span>01</span><div><h3>Understand the landscape</h3><p>Relate visitor places to terrain, land use and environmental constraints through geospatial analysis.</p></div></article><article><span>02</span><div><h3>Plan with evidence</h3><p>Distinguish mapped resources, analytical findings and proposed ideas so visitors and planners can read each with care.</p></div></article><article><span>03</span><div><h3>Respect local context</h3><p>Use stakeholder perspectives and available secondary sources with clear limits and transparent sourcing.</p></div></article></div></div>
+    </section>
+
+    <section class="section research-section" id="research">
+      <div class="section-heading"><div><p class="eyebrow dark"><span class="eyebrow-line"></span> THE RESEARCH</p><h2>Methods behind<br>the <em>experience.</em></h2></div><p class="section-deck">An undergraduate Geography Special Degree study at the University of Colombo, connecting tourism research with spatial analysis, 3D modelling and web development.</p></div>
+      <div class="research-title"><h3>From research question<br>to spatial insight.</h3><p>THE STUDY SEQUENCE</p></div>
+      <div class="method-steps"><article><span>01</span><div class="method-icon">⌖</div><h4>Tourism resource inventory</h4><p>Structure mapped tourism and supporting services for spatial review.</p><small>INVENTORY · 7A FRAME</small></article><article><span>02</span><div class="method-icon">⇢</div><h4>Access & road analysis</h4><p>Assess road connectivity and travel-time catchments using the project network.</p><small>NETWORK · ISOCHRONES</small></article><article><span>03</span><div class="method-icon">⌁</div><h4>Terrain & land analysis</h4><p>Review slope, land cover and environmental screening layers.</p><small>RASTER · TERRAIN</small></article><article><span>04</span><div class="method-icon">◈</div><h4>Suitability & zoning</h4><p>Combine criteria transparently to inform planning recommendations.</p><small>MCDA · PROPOSED ZONES</small></article><article><span>05</span><div class="method-icon">▱</div><h4>Visualise & communicate</h4><p>Translate research outputs into 3D views and an accessible Web-GIS.</p><small>3D · WEB DEVELOPMENT</small></article></div>
+      <div class="research-note"><span>METHOD NOTE</span><p>Analytical outputs and recommendations will be labelled separately from observed inventory data. Methods, sources, assumptions and limitations will be documented alongside each published layer.</p><a href="#webgis">Current GIS connection status ↗</a></div>
+    </section>
+
+      <section class="research-dashboard" id="researchDashboard" aria-labelledby="researchDashboardTitle">
+        <div class="research-dashboard-intro"><div><p class="eyebrow dark"><span class="eyebrow-line"></span> RESEARCH & INTERACTIVE GIS ANALYSIS</p><h3 id="researchDashboardTitle">Evidence for a <em>living landscape.</em></h3></div><p>Choose an analysis to inspect its verified GIS layers, documented results, and supporting methodology. Map layers switch with the selected analysis and include legends and clickable feature details.</p></div>
+        <div class="research-dashboard-grid"><nav class="analysis-module-list" id="analysisModuleList" aria-label="Research analysis modules"></nav><article class="analysis-detail" id="analysisDetail" aria-live="polite"></article></div>
+        <p class="analysis-map-link"><span class="map-live-dot"></span><span id="analysisMapStatus">Map data status will appear here.</span><a href="#webgis">Open verified map <span>↗</span></a></p>
+      </section>
+    </section>
+
+    <section class="frotoft-section" id="frotoft">
+      <div class="section frotoft-inner"><div class="frotoft-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> FROTOFT · INTERACTIVE 3D EXPLORER</p><h2>Step into the<br><em>terrain.</em></h2></div><p>Interactive Frotoft terrain model. Select a validated marker to see its location name. Detailed attraction pages will be developed separately.</p></div>
+        <div class="viewer-frame"><div class="viewer-top"><span><span class="viewer-live"></span> 3D TERRAIN VIEWER</span><label class="upload-model" for="modelInput">LOAD ANOTHER MODEL <span>＋</span></label><input id="modelInput" type="file" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" hidden></div><div class="viewer-legend" aria-label="Map marker categories"><span><i class="legend-marker existing" aria-hidden="true"></i>Existing attractions</span><span><i class="legend-marker proposed" aria-hidden="true"></i>Proposed developments</span></div><div class="viewer-stage" id="viewerStage"><div class="viewer-placeholder" id="viewerPlaceholder"><div class="terrain-glyph"><span></span><span></span><span></span><span></span><span></span></div><p class="eyebrow"><span class="eyebrow-line"></span> FROTOFT TERRAIN</p><h3>Loading the<br>terrain model.</h3><p>The interactive 3D model is loading. You can rotate and zoom it when ready.</p><label class="button button-light upload-large" for="modelInput">Choose a different GLB <span>↑</span></label></div><model-viewer id="terrainViewer" src="assets/models/Frotoft_Web_Complete.glb" camera-controls touch-action="pan-y" loading="lazy" max-pixel-ratio="1.5" shadow-intensity="0.3" exposure="1.0" interaction-prompt="auto" aria-label="Interactive Frotoft terrain model"><div class="viewer-hint" slot="progress-bar">Loading 3D terrain…</div></model-viewer><div class="viewer-tools" id="viewerTools" hidden><button id="resetView" class="viewer-tool">Reset view</button></div></div><div class="viewer-footer"><span>ROTATE <b>DRAG</b></span><span>ZOOM <b>SCROLL / PINCH</b></span><span>HOTSPOTS <b>SELECT A MARKER</b></span><span id="modelStatus">LOADING FROTOFT GLB…</span></div></div>
+        <p class="model-note"><b>Model note</b> Only positions marked validated in Frotoft_Hotspots.json are shown. Locations without validated model positions are withheld. Pins use model-local positions, not displayed survey coordinates.</p>
+      </div>
+    </section>
+
+    <section class="closing-band"><div class="closing-landscape"></div><p class="eyebrow"><span class="eyebrow-line"></span> PUSSELLAWA · SRI LANKA</p><h2>See the region<br><em>with new eyes.</em></h2><a class="button button-light" href="#home">Return to the beginning <span>↑</span></a></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">P<span>.</span></span><span class="brand-name">PUSSELLAWA <small>FIELD GUIDE · SUSTAINABLE TOURISM</small></span></a><div class="footer-credit"><p>RESEARCH PROJECT</p><span>University of Colombo · Geography Special Degree</span><small>Promoting Pussellawa as a Multi-faceted Eco-Tourism Hub</small></div><div class="footer-links"><a href="#research">Research</a><a href="#webgis">Web-GIS</a><a href="#frotoft">Frotoft 3D</a></div><div class="footer-bottom"><span>RESEARCH-LED · PLACE-BASED · UNDER DEVELOPMENT</span><span>© 2026 · PUSSELLAWA STUDY PLATFORM</span></div></footer>
+  <script src="assets/data/pussellawa-webgis-data.js"></script>
+  <script src="assets/web/pussellawa-elevation-stats.js"></script>
+  <script src="assets/data/research-layers.js"></script>
+<script src="assets/data/research-analysis-data.js"></script>
+  <script src="assets/data/attraction-content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
