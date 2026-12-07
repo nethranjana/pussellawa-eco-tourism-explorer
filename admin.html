@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18352a"><title>Attraction Content Studio · Pussellawa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+  <main class="admin-shell">
+    <header class="admin-top"><a class="brand" href="index.html"><span class="brand-mark">P<span>.</span></span><span class="brand-name">PUSSELLAWA <small>ATTRACTION CONTENT STUDIO</small></span></a><a href="index.html#attractions">Back to attractions ↗</a></header>
+    <section class="admin-card"><p class="eyebrow dark">RESEARCHER CONTENT EDITOR</p><h1>Add attraction photos, videos & descriptions.</h1><p>Changes are committed to this website’s GitHub repository. After GitHub Pages publishes the update, the content appears on the selected attraction detail page.</p>
+      <div class="admin-help"><b>One-time setup:</b> Create a GitHub fine-grained personal access token for repository <code>nethranjana/pussellawa-eco-tourism-explorer</code>, with <b>Contents: Read and write</b> permission only. Paste it below. The token stays in this page’s memory and is cleared when you sign out or close the tab. Never send the token in chat or share it with anyone.</div>
+      <label class="admin-field" for="tokenInput">GitHub token<input id="tokenInput" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></label>
+      <div class="admin-actions"><button class="admin-button" id="connectButton" type="button">Connect & load attractions</button><button class="admin-button secondary" id="signOutButton" type="button" hidden>Sign out and clear token</button></div><p class="admin-status" id="status" role="status" aria-live="polite">Not connected. Your attraction pages remain public; only this editor requires your GitHub token.</p>
+    </section>
+    <form class="admin-card" id="editorForm" hidden>
+      <h2>Choose an attraction</h2><label class="admin-field" for="attractionSelect">Selected place<select id="attractionSelect" required></select></label>
+      <label class="admin-field" for="descriptionInput">Description<textarea id="descriptionInput" maxlength="5000" placeholder="Write the description you want shown on this attraction’s detail page."></textarea></label>
+      <label class="admin-check"><input type="checkbox" id="featuredInput"><span>Mark as a main featured attraction (cinematic media gallery style)</span></label>
+      <div class="admin-grid"><label class="admin-field" for="photoFiles">Add photos (JPG, PNG, WebP, GIF)<input id="photoFiles" type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple></label><label class="admin-field" for="videoFiles">Add videos (MP4, WebM)<input id="videoFiles" type="file" accept="video/mp4,video/webm" multiple></label></div>
+      <p class="admin-foot">Keep each media file under 15 MB for reliable repository upload. Uploaded media is public with the site. Removing an item hides it from the page; the committed file remains in Git history.</p>
+      <h3>Current media</h3><div class="admin-existing-list" id="existingMedia"></div>
+      <div class="admin-actions"><button class="admin-button" id="saveButton" type="submit">Save changes to GitHub</button></div>
+    </form>
+    <p class="admin-foot">Only attraction content is edited here. Source GIS records remain unchanged. GitHub Pages is a static host, so this editor uses a narrowly scoped personal token and commits approved content files directly to the site repository.</p>
+  </main>
+  <script src="assets/data/pussellawa-webgis-data.js"></script><script src="admin.js"></script>
+</body></html>

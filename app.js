@@ -88,6 +88,7 @@ if(researchData&&document.getElementById('analysisModuleList')){
     window.dispatchEvent(new CustomEvent('research-module-change',{detail:{id:module.id}}));
   }
   const seenGroups=new Set();researchData.modules.forEach(module=>{if(!seenGroups.has(module.group)){seenGroups.add(module.group);moduleList.append(escText('span','analysis-group-heading',module.group));}const b=document.createElement('button');b.type='button';b.className='analysis-module-button';b.dataset.module=module.id;b.setAttribute('aria-pressed','false');b.append(escText('span','analysis-module-mark',module.state==='map'?'●':'○'),escText('span','',module.title));b.addEventListener('click',()=>renderModule(module));moduleList.append(b);});
+  document.querySelectorAll('.method-step-open[data-analysis]').forEach(button=>button.addEventListener('click',()=>{const module=researchData.modules.find(item=>item.id===button.dataset.analysis);if(!module)return;renderModule(module);document.getElementById('researchDashboard').scrollIntoView({behavior:'smooth',block:'start'});}));
   const initial=researchData.modules.find(m=>m.id==='mcda')||researchData.modules[0];if(initial)renderModule(initial);
 }
 async function loadHotspotData(){
