@@ -34,7 +34,7 @@
   }
   function drawMedia(item) {
     const list = $("existingMedia"); list.replaceChildren();
-    const rows = [...(item.photos || []).map((x, i) => ({ type: "Photo", x, i }), ...(item.videos || []).map((x, i) => ({ type: "Video", x, i }))];
+    const rows = [...(item.photos || []).map((x, i) => ({ type: "Photo", x, i })), ...(item.videos || []).map((x, i) => ({ type: "Video", x, i }))];
     if (!rows.length) { const p = document.createElement("p"); p.textContent = "No media added yet."; list.append(p); }
     rows.forEach(row => {
       const line = document.createElement("div"); line.className = "admin-media-row";
@@ -49,7 +49,7 @@
     const files = [...input.files];
     for (const file of files) {
       const allowed = type === "photos" ? ["image/jpeg", "image/png", "image/webp", "image/gif"] : ["video/mp4", "video/webm"];
-      if (!allowed.includes(file.type)) { setStatus(`Unsupported file type: ${file.file.name}`, "error"); continue; }
+      if (!allowed.includes(file.type)) { setStatus(`Unsupported file type: ${file.name}`, "error"); continue; }
       if (file.size > limit) { setStatus(`${file.file.name} is over 15 MB. Compress it and try again.`, "error"); continue; }
       pending.push({ file, type });
     }
@@ -101,5 +101,5 @@
     } catch (error) { setStatus(`Save failed: ${error.message}. Any media already uploaded remains safely in the repository; retry to save the description and media links.`, "error"); }
     finally { button.disabled = false; }
   });
-  $("signOutButton").addEventListener("click", () => { token = ""; overlay = { featured_ids: [], items: {} }; records = []; pending = []; form.hidden = true; $("tokenInput").disabled = false; $("connectButton").hidden = false; $("signOutButton").hidden = true; $("tokenInput").value = ""; setStatus("Signed out. The token was cleared from this page."); });
+  $("signOutButton").addEventListener("click", () => { token = ""; overlay = { featured_ids: [], items:{} }; records = []; pending = []; form.hidden = true; $("tokenInput").disabled = false; $("connectButton").hidden = false; $("signOutButton").hidden = true; $("tokenInput").value = ""; setStatus("Signed out. The token was cleared from this page."); });
 })();
