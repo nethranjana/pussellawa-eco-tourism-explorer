@@ -112,7 +112,7 @@ function renderHotspots(){
   });
 }
 viewer.addEventListener('load',()=>{
-  modelIsReady=true;viewer.classList.add('model-ready');placeholder.hidden=true;viewerTools.hidden=false;modelStatus.textContent=modelUrl?'LOCAL PREVIEW · '+modelFileName.toUpperCase():'FROTOFT COMPLETE MODEL';viewer.cameraOrbit='auto auto auto';renderHotspots();
+  modelIsReady=true;viewer.classList.add('model-ready');placeholder.hidden=true;viewerTools.hidden=false;modelStatus.textContent=modelUrl?'LOCAL PREVIEW · '+modelFileName.toUpperCase():'FROTOFT COMPLETE MODEL';viewer.cameraOrbit='auto 55deg auto';renderHotspots();
 });
 viewer.addEventListener('error',()=>{
   modelIsReady=false;viewer.classList.remove('model-ready');placeholder.hidden=false;viewerTools.hidden=true;modelStatus.textContent='MODEL COULD NOT LOAD';document.querySelector('#viewerPlaceholder h3').innerHTML='The model could not<br>be loaded.';document.querySelector('#viewerPlaceholder>p:not(.eyebrow)').textContent='Check that Frotoft_Web_Complete.glb is in assets/models, or choose the complete GLB to retry.';
