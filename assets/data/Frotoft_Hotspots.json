@@ -1,0 +1,273 @@
+{
+  "hotspots": [
+    {
+      "id": "frotoft_01",
+      "name": "Frotoft View Point",
+      "category": "existing",
+      "easting": 466858.2,
+      "northing": 781509.2,
+      "position": [
+        -177.2986,
+        -33.6013,
+        92.5564
+      ],
+      "position_validated": true,
+      "surface_position": [
+        -177.2986,
+        -36.4013,
+        92.5564
+      ],
+      "surface_normal": [
+        -0.437136,
+        0.899395,
+        0.0
+      ]
+    },
+    {
+      "id": "frotoft_02",
+      "name": "Gerandigini Ella View Point",
+      "category": "existing",
+      "easting": 466156.7,
+      "northing": 782078.9,
+      "position": null,
+      "position_validated": false,
+      "surface_position": null,
+      "surface_normal": null
+    },
+    {
+      "id": "frotoft_03",
+      "name": "Chariot Path View Point",
+      "category": "existing",
+      "easting": 469846.3,
+      "northing": 782688.7,
+      "position": [
+        78.0946,
+        26.2523,
+        -8.3388
+      ],
+      "position_validated": true,
+      "surface_position": [
+        78.0946,
+        23.4522,
+        -8.3388
+      ],
+      "surface_normal": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": "frotoft_04",
+      "name": "Gerandigini Ella",
+      "category": "existing",
+      "easting": 466281.1,
+      "northing": 781947.4,
+      "position": [
+        -226.6234,
+        -40.3198,
+        55.0725
+      ],
+      "position_validated": true,
+      "surface_position": [
+        -226.6234,
+        -43.1198,
+        55.0725
+      ],
+      "surface_normal": [
+        -0.37354,
+        0.911149,
+        0.174
+      ]
+    },
+    {
+      "id": "frotoft_05",
+      "name": "Chariot Path",
+      "category": "existing",
+      "easting": 469514.0,
+      "northing": 783092.2,
+      "position": [
+        49.6929,
+        21.8613,
+        -42.8545
+      ],
+      "position_validated": true,
+      "surface_position": [
+        49.6929,
+        19.0612,
+        -42.8545
+      ],
+      "surface_normal": [
+        0.082392,
+        0.994199,
+        -0.069131
+      ]
+    },
+    {
+      "id": "frotoft_06",
+      "name": "Frotoft Tea Factory",
+      "category": "existing",
+      "easting": 466987.4,
+      "northing": 781338.4,
+      "position": [
+        -166.2558,
+        -37.7035,
+        107.1667
+      ],
+      "position_validated": true,
+      "surface_position": [
+        -166.2558,
+        -40.5035,
+        107.1667
+      ],
+      "surface_normal": [
+        0.161997,
+        0.976773,
+        0.140252
+      ]
+    },
+    {
+      "id": "frotoft_07",
+      "name": "Perettasi Mountain",
+      "category": "existing",
+      "easting": 470571.8,
+      "northing": 782186.0,
+      "position": [
+        140.1031,
+        39.2336,
+        34.6625
+      ],
+      "position_validated": true,
+      "surface_position": [
+        140.1031,
+        36.4335,
+        34.6625
+      ],
+      "surface_normal": [
+        -0.041704,
+        0.99913,
+        0.0
+      ]
+    },
+    {
+      "id": "frotoft_08",
+      "name": "Eco-Cabana A",
+      "category": "proposed",
+      "easting": 465885.1,
+      "northing": 782703.4,
+      "position": [
+        -260.4695,
+        -32.5249,
+        -9.5963
+      ],
+      "position_validated": true,
+      "surface_position": [
+        -260.4695,
+        -35.3248,
+        -9.5963
+      ],
+      "surface_normal": [
+        -0.223456,
+        0.929771,
+        0.292563
+      ]
+    },
+    {
+      "id": "frotoft_09",
+      "name": "Eco-Cabana B",
+      "category": "proposed",
+      "easting": 468105.1,
+      "northing": 782073.4,
+      "position": [
+        -70.7259,
+        -18.8579,
+        44.2944
+      ],
+      "position_validated": true,
+      "surface_position": [
+        -70.7259,
+        -21.658,
+        44.2944
+      ],
+      "surface_normal": [
+        -0.0,
+        0.999751,
+        0.022309
+      ]
+    },
+    {
+      "id": "frotoft_10",
+      "name": "Eco-Cabana C",
+      "category": "proposed",
+      "easting": 469305.1,
+      "northing": 781263.4,
+      "position": [
+        31.8382,
+        -11.1062,
+        113.5823
+      ],
+      "position_validated": true,
+      "surface_position": [
+        31.8382,
+        -13.9063,
+        113.5823
+      ],
+      "surface_normal": [
+        -0.320679,
+        0.922566,
+        -0.214561
+      ]
+    },
+    {
+      "id": "frotoft_11",
+      "name": "Camping Site D",
+      "category": "proposed",
+      "easting": 466965.1,
+      "northing": 781623.4,
+      "position": [
+        -168.1618,
+        -29.7817,
+        82.7877
+      ],
+      "position_validated": true,
+      "surface_position": [
+        -168.1618,
+        -32.5816,
+        82.7877
+      ],
+      "surface_normal": [
+        0.022211,
+        0.999753,
+        -0.0
+      ]
+    },
+    {
+      "id": "frotoft_12",
+      "name": "Visitor Information Centre",
+      "category": "proposed",
+      "easting": 468105.08,
+      "northing": 781623.41,
+      "position": [
+        -70.7276,
+        -22.5032,
+        82.7868
+      ],
+      "position_validated": true,
+      "surface_position": [
+        -70.7276,
+        -25.3033,
+        82.7868
+      ],
+      "surface_normal": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "surface_snap": {
+    "reference_mesh": "Frotoft_Web_3D.glb terrain mesh in the project",
+    "clearance": "0.2 model units above mesh",
+    "method": "Vertical intersection at each validated X/Z; original position values retained."
+  }
+}

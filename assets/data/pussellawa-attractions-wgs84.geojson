@@ -1,0 +1,2244 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pussellawa Selected Attractions",
+  "source_crs": "EPSG:32644",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC::CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 1,
+        "master_uid": "PUS-T012",
+        "site_name": "oak ray tea bush - ramboda",
+        "function": "Tea",
+        "sub_cat": "Tea Estate / Tea Plantation",
+        "verification": "Needs verification",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466372.39381187817,
+          780084.6610867155
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6955070000001,
+          7.057213999847051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 2,
+        "master_uid": "PUS-T033",
+        "site_name": "WG Vegetable farm",
+        "function": "Agritourism",
+        "sub_cat": "Vegetable Farm / Agritourism - Verify",
+        "verification": "Needs verification",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          462000.2588785195,
+          785086.0379476369
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.65588490000012,
+          7.102427799846077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 3,
+        "master_uid": "PUS-T044",
+        "site_name": "Sisili Agritourism Lanka",
+        "function": "Agritourism",
+        "sub_cat": "Agritourism",
+        "verification": "ver",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          462173.02637136396,
+          781449.6683224293
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.65747370000011,
+          7.069535199846785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 4,
+        "master_uid": "PUS-T059",
+        "site_name": "TEA FLOWER ADVENTURE",
+        "function": "Adventure",
+        "sub_cat": "Tea-based Adventure Tourism - Verify",
+        "verification": "Needs verification",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          464802.52945450373,
+          782739.4397531967
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6812758000001,
+          7.081219099846531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 5,
+        "master_uid": "PUS-T061",
+        "site_name": "Blue field tea garden",
+        "function": "Tea",
+        "sub_cat": "Tea Estate / Tea Plantation",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466633.32960424386,
+          778499.8254990162
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6978790000001,
+          7.0428793998473616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 6,
+        "master_uid": "PUS-T062",
+        "site_name": "Frotoft View Point",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466858.1609449693,
+          781509.1818855067
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6998972000001,
+          7.070102799846773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 7,
+        "master_uid": "PUS-T063",
+        "site_name": "Pekoe Trail Stage 4 - Thawalanthenna to Pundaluoya",
+        "function": "Adventure",
+        "sub_cat": "Nature Walks",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          465260.729553915,
+          781302.8585580114
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6854337000001,
+          7.068226899846811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 8,
+        "master_uid": "PUS-T064",
+        "site_name": "Peacock Hill Hiking Trail Start Location",
+        "function": "Adventure",
+        "sub_cat": "Hiking & Trekking",
+        "verification": "NULL",
+        "site_label": "Peacock Hill Hiking Trail Start Location",
+        "source_coordinates_utm44n": [
+          458829.6169613972,
+          783072.0377986855
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.62718750000013,
+          7.084187499846468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 9,
+        "master_uid": "PUS-T065",
+        "site_name": "Monara Gala Mountain (Peacock Hill)",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "Monara Gala Mountain (Peacock Hill)",
+        "source_coordinates_utm44n": [
+          459400.721308808,
+          783180.9490231783
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.63235820000013,
+          7.085176799846448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 10,
+        "master_uid": "PUS-T066",
+        "site_name": "රජඇළ පිහිල්ල - Rajaela pihilla",
+        "function": "Culture",
+        "sub_cat": "Historical & Heritage Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          461022.2160103185,
+          782781.6263311016
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.64704400000012,
+          7.081575999846525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 11,
+        "master_uid": "PUS-T067",
+        "site_name": "දෙහදු කඩුල්ල / Dehadu Kadulla - Kothmale",
+        "function": "Culture",
+        "sub_cat": "Historical & Heritage Sites",
+        "verification": "NULL",
+        "site_label": "දෙහදු කඩුල්ල / Dehadu Kadulla - Kothmale",
+        "source_coordinates_utm44n": [
+          456039.3048225623,
+          780907.7360762539
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.60193740000014,
+          7.064588899846892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 12,
+        "master_uid": "PUS-T068",
+        "site_name": "Ranamune Raja Pihilla, Kothmale.",
+        "function": "Culture",
+        "sub_cat": "Historical & Heritage Sites",
+        "verification": "NULL",
+        "site_label": "Ranamune Raja Pihilla, Kothmale.",
+        "source_coordinates_utm44n": [
+          459998.21568216116,
+          781559.5752035829
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.63778010000013,
+          7.070514499846763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 13,
+        "master_uid": "PUS-T069",
+        "site_name": "Devathurai Ella Falls",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466734.5894784281,
+          780238.0438465955
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.69878570000012,
+          7.058603599847021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 14,
+        "master_uid": "PUS-T070",
+        "site_name": "Sri Kathirvelayuda Swami Kovil",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          459769.74846906646,
+          785730.1669212051
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.63568170000013,
+          7.108238999845952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 15,
+        "master_uid": "PUS-T071",
+        "site_name": "Shri Bhakta Hanuman Temple",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          464702.03848560434,
+          781957.377207466
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6803707000001,
+          7.0741440998466825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 16,
+        "master_uid": "PUS-T072",
+        "site_name": "Puna Ella Falls",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466434.2605932227,
+          779082.3894255058
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6960731000001,
+          7.048147999847245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 17,
+        "master_uid": "PUS-T073",
+        "site_name": "Wewahena Waterfall",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          461893.8434829351,
+          776337.95572935
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.65497990000013,
+          7.023293899847779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 18,
+        "master_uid": "PUS-T074",
+        "site_name": "Delta Falls",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          462186.91334634426,
+          783915.0975611204
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.65758300000013,
+          7.091836999846305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 19,
+        "master_uid": "PUS-T075",
+        "site_name": "Hellboda Ella Falls",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          461679.4880908267,
+          784101.108372389
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.65298680000011,
+          7.093516199846267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 20,
+        "master_uid": "PUS-T076",
+        "site_name": "Bishani Waterfall",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          457551.1627744237,
+          786549.8727560516
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.61558470000013,
+          7.115637599845793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 21,
+        "master_uid": "PUS-T077",
+        "site_name": "Helbodde Viewpoint",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          464324.6541964205,
+          783634.2524113362
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.67694290000011,
+          7.089310399846358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 22,
+        "master_uid": "PUS-T078",
+        "site_name": "Viewpoint to Kothmale",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          464458.53551836737,
+          783147.5461586436
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6781583000001,
+          7.084908599846455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 23,
+        "master_uid": "PUS-T079",
+        "site_name": "Tea Plantation view point",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          461135.3584768289,
+          784344.4166639725
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.64805780000012,
+          7.095713399846221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 24,
+        "master_uid": "PUS-T080",
+        "site_name": "Poonaella viewpoint",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466392.3345073408,
+          780043.7562283945
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6956878000001,
+          7.056844099847058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 25,
+        "master_uid": "PUS-T081",
+        "site_name": "Puna Ella Viewpoint",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466729.7642074536,
+          779521.2184209848
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6987462000001,
+          7.052119299847161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 26,
+        "master_uid": "PUS-T082",
+        "site_name": "Karnagala View Point කර්ණාගල",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          463686.6560428762,
+          778737.1174013767
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6711969000001,
+          7.045007899847311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 27,
+        "master_uid": "PUS-T083",
+        "site_name": "Kotmale Reservoir Observation Point කොත්මලේ වේල්ල නැරඹුම් මැදිරිය",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          455850.5650313027,
+          780817.1144109489
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.60022910000013,
+          7.06376769984691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 28,
+        "master_uid": "PUS-T084",
+        "site_name": "Sri Bodirajaramaya Temple",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          459176.778857337,
+          785390.3991924105
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.63031440000013,
+          7.105161299846015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 29,
+        "master_uid": "PUS-T085",
+        "site_name": "Muthumāri Amman Kovil",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          460268.17286405864,
+          785500.6859929519
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.64019690000012,
+          7.106166699845997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 30,
+        "master_uid": "PUS-T086",
+        "site_name": "Historic Hindu Temple",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          459755.3010809735,
+          785725.7784291719
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.63555090000013,
+          7.108199199845951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 31,
+        "master_uid": "PUS-T087",
+        "site_name": "SRI MUTHUMARIYAMMAN TEMPLE KALUGALLA",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          461345.63848954265,
+          787132.0078815409
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.64994290000011,
+          7.120930699845676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 32,
+        "master_uid": "PUS-T088",
+        "site_name": "SRI SITHY VINAYAGAR ALAYAM PUSSELLAWA",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          459610.6159396144,
+          786700.0974501591
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.63423370000014,
+          7.117011599845762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 33,
+        "master_uid": "PUS-T089",
+        "site_name": "ශ්‍රී මහා ශීව වීර බද්‍රකාලි අම්මාන් දෙවස්තාන",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          460052.6358402623,
+          786033.2591423141
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.63824130000012,
+          7.1109826998458905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 34,
+        "master_uid": "PUS-T090",
+        "site_name": "Sri Kathiresan Hindu Temple",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          459747.73454182607,
+          785750.9785700695
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.63548220000014,
+          7.108427099845946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 35,
+        "master_uid": "PUS-T091",
+        "site_name": "Ramboda Falls",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "Ramboda Falls",
+        "source_coordinates_utm44n": [
+          467457.16177485563,
+          779791.5861697547
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.70533100000011,
+          7.054569199847108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 36,
+        "master_uid": "PUS-T092",
+        "site_name": "Lower Ramboda Falls | පහල රම්බොඩ ඇල්ල",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "Lower Ramboda Falls | පහල රම්බොඩ ඇල්ල",
+        "source_coordinates_utm44n": [
+          466840.0423269402,
+          779801.2878278234
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6997431000001,
+          7.054653399847104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 37,
+        "master_uid": "PUS-T093",
+        "site_name": "Gerandigini Ella View Point",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466156.69318875816,
+          782078.9413945207
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6935420000001,
+          7.075252599846658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 38,
+        "master_uid": "PUS-T094",
+        "site_name": "ramboda waterfall",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          467113.60056489304,
+          779021.1280721367
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7022246000001,
+          7.047597799847257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 39,
+        "master_uid": "PUS-T095",
+        "site_name": "Frotoft Hills",
+        "function": "Adventure",
+        "sub_cat": "Hiking & Trekking",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          469519.6052941788,
+          783788.6639671366
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7239844000001,
+          7.090737499846327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 40,
+        "master_uid": "PUS-T096",
+        "site_name": "Chariot Path",
+        "function": "Nature",
+        "sub_cat": "Mountains & Natural Landscapes",
+        "verification": "NULL",
+        "site_label": "Chariot Path",
+        "source_coordinates_utm44n": [
+          469514.01204393065,
+          783092.2133994871
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.72393750000009,
+          7.084437499846464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 41,
+        "master_uid": "PUS-T097",
+        "site_name": "Chariot Path view point",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "Chariot Path view point",
+        "source_coordinates_utm44n": [
+          469846.2977261858,
+          782688.7040720328
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.72694860000009,
+          7.080789199846542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 42,
+        "master_uid": "PUS-T098",
+        "site_name": "Chariot Parth hike start point",
+        "function": "Adventure",
+        "sub_cat": "Hiking & Trekking",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          467525.1433972053,
+          782913.5605329622
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7059287000001,
+          7.082810399846498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 43,
+        "master_uid": "PUS-T099",
+        "site_name": "Green Field Estate Trail",
+        "function": "Adventure",
+        "sub_cat": "Nature Walks",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          464922.8460911445,
+          779597.1251773352
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6823847000001,
+          7.052795099847145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 44,
+        "master_uid": "PUS-T100",
+        "site_name": "Pekoe Trail Falls",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          463472.41709321993,
+          777218.154470198
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6692668000001,
+          7.0312662998476085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 45,
+        "master_uid": "PUS-T101",
+        "site_name": "Manika Watuna wala",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          460581.85341965884,
+          788059.293558253
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.64301960000012,
+          7.129313399845497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 46,
+        "master_uid": "PUS-T102",
+        "site_name": "Pusellava Water Fall",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          457225.3561671949,
+          785091.7191042992
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.61264530000011,
+          7.102445099846075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 47,
+        "master_uid": "PUS-T103",
+        "site_name": "Doragala Dam",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          457547.7026453351,
+          782602.6505071855
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.61558300000013,
+          7.07993209984656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 48,
+        "master_uid": "PUS-T104",
+        "site_name": "Kotmale Mahaweli Maha Seya",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          456327.54137079016,
+          781470.8176750013
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.60454300000013,
+          7.0696845998467825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 49,
+        "master_uid": "PUS-T105",
+        "site_name": "Ravana Rocky Plain",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          471507.4168267358,
+          778390.7342064217
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7420120000001,
+          7.041918999847377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 50,
+        "master_uid": "PUS-T106",
+        "site_name": "Ramboda new river view",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          467678.02776867576,
+          779541.6191791183
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.70733230000012,
+          7.052309299847155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 51,
+        "master_uid": "PUS-T107",
+        "site_name": "Ramboda Falls Natural Pool",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "Ramboda Falls Natural Pool",
+        "source_coordinates_utm44n": [
+          467511.45906332554,
+          779729.7333183815
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7058230000001,
+          7.05400999984712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 52,
+        "master_uid": "PUS-T108",
+        "site_name": "upper ramboda ella view point",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          467461.6723304961,
+          779956.2670696783
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.70537090000012,
+          7.056058899847074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 53,
+        "master_uid": "PUS-T109",
+        "site_name": "Upper ramboda fall",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          467448.2613560969,
+          780037.8712212655
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7052490000001,
+          7.05679699984706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 54,
+        "master_uid": "PUS-T110",
+        "site_name": "Ramboda falls natural pond",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "Ramboda falls natural pond",
+        "source_coordinates_utm44n": [
+          467171.8190044596,
+          779774.4111112528
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7027474000001,
+          7.054412199847109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 55,
+        "master_uid": "PUS-T111",
+        "site_name": "Center Ramboda Falls | මැද රම්බොඩ ඇල්ල",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "Center Ramboda Falls | මැද රම්බොඩ ඇල්ල",
+        "source_coordinates_utm44n": [
+          466995.95841207664,
+          779797.2190289441
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7011549000001,
+          7.054617499847105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 56,
+        "master_uid": "PUS-T113",
+        "site_name": "Gerandigini Ella / Vattakani Ella",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466281.1000172597,
+          781947.3842948012
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6946693000001,
+          7.074063299846689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 57,
+        "master_uid": "PUS-T114",
+        "site_name": "Ramboda tunnel view point",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466958.3006244397,
+          779576.644029751
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7008152000001,
+          7.052621999847149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 58,
+        "master_uid": "PUS-T115",
+        "site_name": "Bluefield View Point",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466957.6974124448,
+          779617.6578350477
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7008095000001,
+          7.05299299984714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 59,
+        "master_uid": "PUS-T116",
+        "site_name": "Kothmale old View point",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          456447.43107348523,
+          781078.5416604254
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.60563160000012,
+          7.066137099846857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 60,
+        "master_uid": "PUS-T117",
+        "site_name": "Maanaa Trail",
+        "function": "Adventure",
+        "sub_cat": "Nature Walks",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          465116.67782265367,
+          781923.8078358285
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6841255000001,
+          7.073842999846691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 61,
+        "master_uid": "PUS-T118",
+        "site_name": "Maanaa Path to Glenloch",
+        "function": "Adventure",
+        "sub_cat": "Nature Walks",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          465582.76647140406,
+          781819.9869248167
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6883466000001,
+          7.072906699846711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 62,
+        "master_uid": "PUS-T119",
+        "site_name": "Frotoff Peak End",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          465277.7950254491,
+          782336.9845100322
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6855819000001,
+          7.077581499846612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 63,
+        "master_uid": "PUS-T120",
+        "site_name": "Kondakala view point கொண்டகலை කොන්ඩකැලෙ",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          467913.93328840105,
+          777703.1994208739
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7094787000001,
+          7.035680599847514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 64,
+        "master_uid": "PUS-T121",
+        "site_name": "Range Ella (රංගේ ඇල්ල)",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          468707.6153724252,
+          777080.1944096059
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.71666840000009,
+          7.030049399847636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 65,
+        "master_uid": "PUS-T122",
+        "site_name": "Adma fall",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          468734.8040808411,
+          777093.6206019893
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.71691450000009,
+          7.030170999847633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 66,
+        "master_uid": "PUS-T123",
+        "site_name": "View Point Labukele",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          469093.2038451389,
+          775899.9512753929
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.72016600000009,
+          7.0193751998478655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 67,
+        "master_uid": "PUS-T124",
+        "site_name": "Glenloch",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          465158.95450396056,
+          783651.1895323416
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.68449770000011,
+          7.089468799846356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 68,
+        "master_uid": "PUS-T125",
+        "site_name": "Upper Glenloch View Point",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          465179.98312145605,
+          783329.5561085633
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.68469010000011,
+          7.086559499846416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 69,
+        "master_uid": "PUS-T219",
+        "site_name": "Sogama Tea Estate",
+        "function": "Tea",
+        "sub_cat": "Tea Estate / Tea Plantation",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          459046.686035008,
+          786992.3086367806
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.62912470000013,
+          7.119650799845704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 70,
+        "master_uid": "PUS-T220",
+        "site_name": "Rhinland Tea Factory",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          458638.966378103,
+          786040.9502775131
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.62543940000013,
+          7.111042099845891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 71,
+        "master_uid": "PUS-T222",
+        "site_name": "Melfort Green Teas Pvt Ltd",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          459840.3999323465,
+          785926.8006740878
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.63632010000015,
+          7.110018199845913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 72,
+        "master_uid": "PUS-T224",
+        "site_name": "Rothschild Tea Estate - Factory",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          460435.0804643267,
+          783966.0787574626
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.64171910000013,
+          7.092286199846294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 73,
+        "master_uid": "PUS-T226",
+        "site_name": "Rojah Estate",
+        "function": "Tea",
+        "sub_cat": "Tea Estate / Tea Plantation",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          459560.29098050226,
+          786430.0209909026
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.63377990000012,
+          7.114568199845815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 74,
+        "master_uid": "PUS-T227",
+        "site_name": "Nayapane Estate Tea Factory",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          454654.8731592853,
+          784287.6701760044
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.58937460000014,
+          7.0951518998462335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 75,
+        "master_uid": "PUS-T232",
+        "site_name": "Bluefield Tea Factory",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466663.53093406913,
+          778441.2817236519
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6981528000001,
+          7.042349999847369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 76,
+        "master_uid": "PUS-T233",
+        "site_name": "Kingswood Tea Factory",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466738.17863570934,
+          779245.6271102856
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6988240000001,
+          7.049626399847215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 77,
+        "master_uid": "PUS-T234",
+        "site_name": "Oak Ray Tea Factory & Museum",
+        "function": "Tea",
+        "sub_cat": "Tea Factory & Museum",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466341.5397685516,
+          780105.5969944935
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.69522750000012,
+          7.0574031998470454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 78,
+        "master_uid": "PUS-T235",
+        "site_name": "Frotoft Tea Factory",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466987.3828904392,
+          781338.4452155061
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7010683000001,
+          7.068559099846804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 79,
+        "master_uid": "PUS-T236",
+        "site_name": "Green Field Estate View Point",
+        "function": "Nature",
+        "sub_cat": "Estate Viewpoint",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          464662.5902564018,
+          779302.3484992775
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6800300000001,
+          7.050126999847203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 80,
+        "master_uid": "PUS-T237",
+        "site_name": "Green Field Estate",
+        "function": "Tea",
+        "sub_cat": "Tea Estate / Tea Plantation",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          464720.6095391485,
+          779196.182207628
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6805560000001,
+          7.049166999847222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 81,
+        "master_uid": "PUS-T238",
+        "site_name": "Wedamulla Plantations",
+        "function": "Tea",
+        "sub_cat": "Tea Estate / Tea Plantation",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          467497.2310428425,
+          780319.4067484923
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.70569080000011,
+          7.059343999847004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 82,
+        "master_uid": "PUS-T239",
+        "site_name": "Glenloch",
+        "function": "Tea",
+        "sub_cat": "Tea Estate / Attraction - Verify",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          464201.5542965744,
+          782270.4988432733
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6758368000001,
+          7.076973399846623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 83,
+        "master_uid": "PUS-T240",
+        "site_name": "Damro Tea",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          468809.85332307953,
+          776272.1040780038
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.71759850000008,
+          7.022740099847794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 84,
+        "master_uid": "PUS-T241",
+        "site_name": "Ramboda Estate ( RAMSITA)",
+        "function": "Tea",
+        "sub_cat": "Tea Estate / Tea Plantation",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466041.1522308965,
+          779126.9656323167
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.69251340000011,
+          7.048548899847236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 85,
+        "master_uid": "PUS-T261",
+        "site_name": "Old_Bridge",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          467542.7484033704,
+          780046.651312763
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.70610450794159,
+          7.056876962400534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 86,
+        "master_uid": "PUS-T264",
+        "site_name": "Palagolla Ella Fall",
+        "function": "Nature",
+        "sub_cat": "Waterfalls",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          467342.896421271,
+          778749.025953207
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.70430233858593,
+          7.045137729625113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 87,
+        "master_uid": "PUS-T269",
+        "site_name": "Vally Viewpoint",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          468956.70010861295,
+          776418.4235800203
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.71892727304413,
+          7.024064482120102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 88,
+        "master_uid": "PUS-T280",
+        "site_name": "puna waterfall viewpoint",
+        "function": "Nature",
+        "sub_cat": "Viewpoints",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          466458.9312766691,
+          779175.5827239677
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.69629593404295,
+          7.048991154650452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 89,
+        "master_uid": "PUS-T281",
+        "site_name": "Perettasi Mountain",
+        "function": "Nature",
+        "sub_cat": "Mountains & Natural Landscapes",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          470571.83162848896,
+          782185.9910166054
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.73352110112478,
+          7.076245549310292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 90,
+        "master_uid": "PUS-T298",
+        "site_name": "Ancient Sri Dalada Karandu Purana Viharaya",
+        "function": "Culture",
+        "sub_cat": "Religious & Cultural Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          465374.45918573445,
+          779422.6335373044
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.68647496880962,
+          7.05121944465909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 91,
+        "master_uid": "PUS-T305",
+        "site_name": "Kahapathana estate",
+        "function": "Tea",
+        "sub_cat": "Tea Estate / Tea Plantation",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          462922.1691281795,
+          776450.3966922389
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.66428970841763,
+          7.024317774900182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 92,
+        "master_uid": "PUS-T306",
+        "site_name": "Kumballuwa tea Factory",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          462541.3511737627,
+          776720.252758976
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.66083997639876,
+          7.0267563565717435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 93,
+        "master_uid": "PUS-T322",
+        "site_name": "Helboda Tea Factory",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          464953.1130434812,
+          784301.207978107
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.68262970102275,
+          7.095347460406979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 94,
+        "master_uid": "PUS-T348",
+        "site_name": "New Peacock State Tea Factory",
+        "function": "Tea",
+        "sub_cat": "Tea Factories",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          456674.8539431017,
+          785219.5049710481
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.60765921168115,
+          7.103596824476065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 95,
+        "master_uid": "PUS-T349",
+        "site_name": "Teaplantation Workers Museum Doragala",
+        "function": "Culture",
+        "sub_cat": "Historical & Heritage Sites",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          457060.2834823587,
+          783944.6226488905
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.61115918351416,
+          7.092067539120929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 96,
+        "master_uid": "PUS-T350",
+        "site_name": "Memalai Estate",
+        "function": "Tea",
+        "sub_cat": "Tea Estate / Tea Plantation",
+        "verification": "NULL",
+        "site_label": "",
+        "source_coordinates_utm44n": [
+          455441.26764300733,
+          782538.4989802616
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.59650948179767,
+          7.079335655779112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fid": 97,
+        "master_uid": "PUS-T352",
+        "site_name": "Purana Kadadora Viharaya",
+        "function": "Culture",
+        "sub_cat": "Historical & Heritage Sites",
+        "verification": "NULL",
+        "site_label": "Purana Kadadora Viharaya",
+        "source_coordinates_utm44n": [
+          456280.8357724763,
+          780938.8958008536
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.60412417911729,
+          7.0648726238040025
+        ]
+      }
+    }
+  ]
+}
