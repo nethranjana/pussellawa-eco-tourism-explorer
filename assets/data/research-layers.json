@@ -12,7 +12,7 @@
       "legend": "continuous",
       "unit": "degrees",
       "resample": "bilinear",
-      "display_min": 0.0,
+      "display_min": 0,
       "display_max": 62.970252990722656,
       "url": "assets/web/research/slope-degrees.png",
       "bounds": [
@@ -30,12 +30,12 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": -9999.0,
+      "nodata": -9999,
       "legend_items": null,
       "stats": {
         "valid_count": 158751,
         "area_km2": 142.8759,
-        "min": 0.0,
+        "min": 0,
         "max": 62.970252990722656,
         "mean": 17.06588363647461,
         "counts": {}
@@ -67,7 +67,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -113,8 +113,8 @@
       "stats": {
         "valid_count": 158751,
         "area_km2": 142.8759,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.2021026639202272,
         "counts": {
           "1": 6295,
@@ -150,7 +150,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -196,8 +196,8 @@
       "stats": {
         "valid_count": 158758,
         "area_km2": 142.88219999999998,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 2.80833091875685,
         "counts": {
           "1": 13751,
@@ -233,7 +233,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -279,8 +279,8 @@
       "stats": {
         "valid_count": 131016,
         "area_km2": 117.9144,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 2.781805275691519,
         "counts": {
           "1": 12686,
@@ -300,8 +300,8 @@
       "legend": "continuous",
       "unit": "metres",
       "resample": "bilinear",
-      "display_min": 0.0,
-      "display_max": 4670.0,
+      "display_min": 0,
+      "display_max": 4670,
       "url": "assets/web/research/road-distance-primary.png",
       "bounds": [
         [
@@ -318,13 +318,13 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": -9999.0,
+      "nodata": -9999,
       "legend_items": null,
       "stats": {
         "valid_count": 158758,
         "area_km2": 142.88219999999998,
-        "min": 0.0,
-        "max": 4670.0,
+        "min": 0,
+        "max": 4670,
         "mean": 1030.930113758047,
         "counts": {
           "0": 4320,
@@ -3532,8 +3532,8 @@
       "legend": "continuous",
       "unit": "metres",
       "resample": "bilinear",
-      "display_min": 0.0,
-      "display_max": 2330.0,
+      "display_min": 0,
+      "display_max": 2330,
       "url": "assets/web/research/road-distance-tracks.png",
       "bounds": [
         [
@@ -3550,13 +3550,13 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": -9999.0,
+      "nodata": -9999,
       "legend_items": null,
       "stats": {
         "valid_count": 158758,
         "area_km2": 142.88219999999998,
-        "min": 0.0,
-        "max": 2330.0,
+        "min": 0,
+        "max": 2330,
         "mean": 230.30886632484663,
         "counts": {
           "0": 15264,
@@ -4753,7 +4753,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -4799,8 +4799,8 @@
       "stats": {
         "valid_count": 158758,
         "area_km2": 142.88219999999998,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.1593179556305824,
         "counts": {
           "1": 27689,
@@ -4836,7 +4836,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -4882,8 +4882,8 @@
       "stats": {
         "valid_count": 158758,
         "area_km2": 142.88219999999998,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 4.5615591025334155,
         "counts": {
           "1": 387,
@@ -4919,7 +4919,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 0,
@@ -4941,8 +4941,8 @@
       "stats": {
         "valid_count": 158758,
         "area_km2": 142.88219999999998,
-        "min": 0.0,
-        "max": 1.0,
+        "min": 0,
+        "max": 1,
         "mean": 0.4636175814762091,
         "counts": {
           "0": 85155,
@@ -4975,7 +4975,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 0,
@@ -4997,8 +4997,8 @@
       "stats": {
         "valid_count": 158758,
         "area_km2": 142.88219999999998,
-        "min": 0.0,
-        "max": 1.0,
+        "min": 0,
+        "max": 1,
         "mean": 0.4636175814762091,
         "counts": {
           "0": 85155,
@@ -5031,7 +5031,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 0,
@@ -5069,8 +5069,8 @@
       "stats": {
         "valid_count": 84562,
         "area_km2": 76.1058,
-        "min": 0.0,
-        "max": 3.0,
+        "min": 0,
+        "max": 3,
         "mean": 0.033360138123507015,
         "counts": {
           "0": 82674,
@@ -5105,7 +5105,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5151,8 +5151,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.1977889058228706,
         "counts": {
           "1": 841,
@@ -5188,7 +5188,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5234,8 +5234,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.167610131359315,
         "counts": {
           "1": 1224,
@@ -5271,7 +5271,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5317,8 +5317,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.293961825967051,
         "counts": {
           "1": 2506,
@@ -5354,7 +5354,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5400,8 +5400,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.167477078646249,
         "counts": {
           "1": 1496,
@@ -5437,7 +5437,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5483,8 +5483,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 2.9392311972325036,
         "counts": {
           "1": 2800,
@@ -5520,7 +5520,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5566,8 +5566,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.4708372644362195,
         "counts": {
           "1": 777,
@@ -5603,7 +5603,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5649,8 +5649,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.7331567360959914,
         "counts": {
           "1": 29,
@@ -5686,7 +5686,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5732,8 +5732,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.6674528872438734,
         "counts": {
           "1": 179,
@@ -5769,7 +5769,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5815,8 +5815,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 4.229032101990953,
         "counts": {
           "1": 1,
@@ -5852,7 +5852,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5898,8 +5898,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.6647797372813704,
         "counts": {
           "1": 310,
@@ -5935,7 +5935,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -5981,8 +5981,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 3.4512059414084235,
         "counts": {
           "1": 29,
@@ -6018,7 +6018,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 1,
@@ -6064,8 +6064,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 1.0,
-        "max": 5.0,
+        "min": 1,
+        "max": 5,
         "mean": 4.081464547499818,
         "counts": {
           "1": 29,
@@ -6101,7 +6101,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 0,
@@ -6132,16 +6132,16 @@
           "label": "3/6 scenarios",
           "color": "#c4aa6b",
           "count": 0,
-          "area_km2": 0.0,
-          "percent": 0.0
+          "area_km2": 0,
+          "percent": 0
         },
         {
           "value": 4,
           "label": "4/6 scenarios",
           "color": "#a6b275",
           "count": 0,
-          "area_km2": 0.0,
-          "percent": 0.0
+          "area_km2": 0,
+          "percent": 0
         },
         {
           "value": 5,
@@ -6163,8 +6163,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 0.0,
-        "max": 6.0,
+        "min": 0,
+        "max": 6,
         "mean": 2.145402423978518,
         "counts": {
           "0": 40257,
@@ -6200,7 +6200,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 0,
@@ -6231,16 +6231,16 @@
           "label": "3/6 scenarios",
           "color": "#c4aa6b",
           "count": 0,
-          "area_km2": 0.0,
-          "percent": 0.0
+          "area_km2": 0,
+          "percent": 0
         },
         {
           "value": 4,
           "label": "4/6 scenarios",
           "color": "#a6b275",
           "count": 0,
-          "area_km2": 0.0,
-          "percent": 0.0
+          "area_km2": 0,
+          "percent": 0
         },
         {
           "value": 5,
@@ -6262,8 +6262,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 0.0,
-        "max": 6.0,
+        "min": 0,
+        "max": 6,
         "mean": 4.093294143261485,
         "counts": {
           "0": 7404,
@@ -6299,7 +6299,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 0,
@@ -6378,8 +6378,8 @@
           "label": "9/12 scenarios",
           "color": "#8cac7f",
           "count": 0,
-          "area_km2": 0.0,
-          "percent": 0.0
+          "area_km2": 0,
+          "percent": 0
         },
         {
           "value": 10,
@@ -6409,8 +6409,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 0.0,
-        "max": 12.0,
+        "min": 0,
+        "max": 12,
         "mean": 6.2386965672400025,
         "counts": {
           "0": 7404,
@@ -6453,7 +6453,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 0,
@@ -6492,16 +6492,16 @@
           "label": "4/7 source agreement",
           "color": "#aa8b55",
           "count": 0,
-          "area_km2": 0.0,
-          "percent": 0.0
+          "area_km2": 0,
+          "percent": 0
         },
         {
           "value": 5,
           "label": "5/7 source agreement",
           "color": "#b89b60",
           "count": 0,
-          "area_km2": 0.0,
-          "percent": 0.0
+          "area_km2": 0,
+          "percent": 0
         },
         {
           "value": 6,
@@ -6523,8 +6523,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 0.0,
-        "max": 7.0,
+        "min": 0,
+        "max": 7,
         "mean": 2.800360451895396,
         "counts": {
           "0": 20821,
@@ -6561,7 +6561,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 0,
@@ -6591,8 +6591,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 0.0,
-        "max": 2.0,
+        "min": 0,
+        "max": 2,
         "mean": 0.9903839175557007,
         "counts": {
           "0": 28526,
@@ -6626,7 +6626,7 @@
       "source_crs": "EPSG:32644",
       "web_crs": "EPSG:4326",
       "resolution_m": 30,
-      "nodata": 255.0,
+      "nodata": 255,
       "legend_items": [
         {
           "value": 0,
@@ -6656,8 +6656,8 @@
       "stats": {
         "valid_count": 82674,
         "area_km2": 74.4066,
-        "min": 0.0,
-        "max": 2.0,
+        "min": 0,
+        "max": 2,
         "mean": 0.5108377482642669,
         "counts": {
           "0": 53783,
@@ -6785,7 +6785,7 @@
       "web_geometryless_features": 0,
       "geometry": "multi polygon",
       "source_file": "Pussellawa Waterbodies StudyArea.geojson",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/waterbodies.js"
     },
     "stream-area-polygons": {
@@ -6814,7 +6814,7 @@
       "web_geometryless_features": 0,
       "geometry": "multi polygon",
       "source_file": "Pussellawa Stream Area StudyArea.geojson",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/stream-area-polygons.js"
     },
     "stream-buffer": {
@@ -6841,7 +6841,7 @@
       "web_geometryless_features": 0,
       "geometry": "multi polygon",
       "source_file": "Pussellawa_Stream_Buffer_30m_Preliminary.gpkg",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/stream-buffer.js"
     },
     "waterbody-buffer": {
@@ -6869,7 +6869,7 @@
       "web_geometryless_features": 0,
       "geometry": "multi polygon",
       "source_file": "Pussellawa_Waterbody_Buffer_30m_Preliminary.gpkg",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/waterbody-buffer.js"
     },
     "water-constraint": {
@@ -6896,7 +6896,7 @@
       "web_geometryless_features": 0,
       "geometry": "multi polygon",
       "source_file": "Pussellawa_Water_Constraint_30m_Preliminary.gpkg",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/water-constraint.js"
     },
     "dense-forest": {
@@ -6924,7 +6924,7 @@
       "web_geometryless_features": 0,
       "geometry": "multi polygon",
       "source_file": "Pussellawa_Dense_Forest_StudyArea_UTM44N.gpkg",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/dense-forest.js"
     },
     "environment-constraint-vector": {
@@ -6951,7 +6951,7 @@
       "web_geometryless_features": 0,
       "geometry": "multi polygon",
       "source_file": "Pussellawa_Environmental_Constraint_30m_Preliminary.gpkg",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/environment-constraint-vector.js"
     },
     "landuse": {
@@ -7000,7 +7000,7 @@
       "web_geometryless_features": 1,
       "geometry": "multi polygon",
       "source_file": "Pussellawa_Landuse_StudyArea_UTM44N.gpkg",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/landuse.js"
     },
     "hazard-kandy": {
@@ -7044,7 +7044,7 @@
       "web_geometryless_features": 7,
       "geometry": "multi polygon",
       "source_file": "Kandy_Hazard_Clipped.gpkg",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/hazard-kandy.js"
     },
     "hazard-nuwara": {
@@ -7088,7 +7088,7 @@
       "web_geometryless_features": 9,
       "geometry": "multi polygon",
       "source_file": "Nuwara_Hazard_Clipped.gpkg",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/hazard-nuwara.js"
     },
     "attraction-gap-7a": {
@@ -7099,12 +7099,8 @@
       "style": "gap",
       "legend_items": [
         {
-          "label": "Low mapped relative gap",
+          "label": "Low / moderate screening",
           "color": "#809865"
-        },
-        {
-          "label": "Moderate mapped relative gap",
-          "color": "#d1b35f"
         },
         {
           "label": "High relative gap",
@@ -7157,7 +7153,7 @@
           "color": "#d2a653"
         },
         {
-          "label": "Emerging",
+          "label": "Emerging mapped potential",
           "color": "#91a66e"
         },
         {
@@ -7230,8 +7226,28 @@
       "style": "gn-potential",
       "legend_items": [
         {
-          "label": "GN connectivity and GAP attributes",
-          "color": "#a96643"
+          "label": "Culture Dominant",
+          "color": "#8f7186"
+        },
+        {
+          "label": "Limited evidence",
+          "color": "#8b9285"
+        },
+        {
+          "label": "Mixed Function",
+          "color": "#d2a653"
+        },
+        {
+          "label": "Nature Dominant",
+          "color": "#567c51"
+        },
+        {
+          "label": "No mapped attraction evidence",
+          "color": "#c7c7b8"
+        },
+        {
+          "label": "Tea Dominant",
+          "color": "#819a54"
         }
       ],
       "popup": [
@@ -7251,7 +7267,7 @@
       "web_geometryless_features": 0,
       "geometry": "multi polygon",
       "source_file": "GN_TOURISM_CONNECTIVITY_ZONES_FINAL.geojson",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/gn-connectivity-zones.js"
     },
     "scenario-b-zoning": {
@@ -7263,8 +7279,24 @@
       "style": "gn-potential",
       "legend_items": [
         {
-          "label": "Scenario B resource-potential zone",
+          "label": "High mapped potential",
+          "color": "#a96643"
+        },
+        {
+          "label": "Moderate mapped potential",
           "color": "#d2a653"
+        },
+        {
+          "label": "Emerging mapped potential",
+          "color": "#91a66e"
+        },
+        {
+          "label": "Limited evidence",
+          "color": "#8b9285"
+        },
+        {
+          "label": "No mapped evidence",
+          "color": "#c7c7b8"
         }
       ],
       "popup": [
@@ -7284,7 +7316,7 @@
       "web_geometryless_features": 0,
       "geometry": "multi polygon",
       "source_file": "Scenario B Tourism Zoning.geojson",
-      "simplify_m": 4.0,
+      "simplify_m": 4,
       "javascript": "assets/web/research/scenario-b-zoning.js"
     },
     "attraction-accessibility-97": {
@@ -7316,7 +7348,7 @@
       "web_geometryless_features": 0,
       "geometry": "point",
       "source_file": "PUSSELLAWA_ATTRACTION_ACCESSIBILITY_FINAL.geojson",
-      "simplify_m": 0.0,
+      "simplify_m": 0,
       "javascript": "assets/web/research/attraction-accessibility-97.js"
     },
     "tourism-hubs-3": {
@@ -7345,7 +7377,7 @@
       "web_geometryless_features": 0,
       "geometry": "point",
       "source_file": "PUSSELLAWA_TOURISM_HUBS_FINAL.geojson",
-      "simplify_m": 0.0,
+      "simplify_m": 0,
       "javascript": "assets/web/research/tourism-hubs-3.js"
     }
   }
