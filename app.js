@@ -1,3 +1,24 @@
+const welcomeScreen=document.getElementById('welcomeScreen');
+if(welcomeScreen){
+  let welcomeSeen=false;
+  try{welcomeSeen=sessionStorage.getItem('pussellawaWelcomeSeen')==='1';}catch{}
+  if(welcomeSeen){welcomeScreen.hidden=true;}
+  else{
+    document.body.classList.add('welcome-open');
+    document.querySelector('.site-header')?.setAttribute('inert','');
+    document.querySelector('main')?.setAttribute('inert','');
+    document.querySelector('.site-footer')?.setAttribute('inert','');
+    document.getElementById('enterSite')?.addEventListener('click',()=>{
+      try{sessionStorage.setItem('pussellawaWelcomeSeen','1');}catch{}
+      welcomeScreen.classList.add('is-leaving');
+      window.setTimeout(()=>{
+        welcomeScreen.hidden=true;welcomeScreen.classList.remove('is-leaving');document.body.classList.remove('welcome-open');
+        document.querySelector('.site-header')?.removeAttribute('inert');document.querySelector('main')?.removeAttribute('inert');document.querySelector('.site-footer')?.removeAttribute('inert');
+        history.replaceState(null,'',location.pathname+location.search+'#home');window.scrollTo({top:0,behavior:'instant'});
+      },560);
+    });
+  }
+}
 const nav=document.getElementById('mainNav');
 const menuToggle=document.getElementById('menuToggle');
 menuToggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation')});
