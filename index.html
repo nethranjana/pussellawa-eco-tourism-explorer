@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261208-user-landscape">
+  <link rel="stylesheet" href="styles.css?v=20261208-weather-panel">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
@@ -48,6 +48,22 @@
         <div class="hero-actions"><a class="button button-light" href="#explore">Explore the region <span>↘</span></a><a class="text-link" href="#research">Inside the research <span>↗</span></a></div>
         <div class="hero-note"><span class="pulse-dot"></span> A living research platform <span class="note-divider">/</span> Geography Special Degree · University of Colombo <span class="note-divider">/</span> <span class="photo-credit">Project-provided landscape visual</span></div>
       </div>
+      <details class="weather-panel" id="weatherPanel" open data-sky="cloud">
+        <summary class="weather-summary" aria-label="Pussellawa area weather forecast">
+          <span class="weather-topline"><i class="weather-live-dot" aria-hidden="true"></i>PUSSELLAWA AREA <span id="weatherUpdated">LIVE FORECAST</span></span>
+          <span class="weather-current"><span class="weather-icon" id="weatherIcon" aria-hidden="true">&#9729;</span><span class="weather-reading"><strong id="weatherTemp">--°</strong><span id="weatherCondition">Loading forecast...</span></span></span>
+          <span class="weather-summary-hint">TODAY + 5-DAY FORECAST <b aria-hidden="true">⌄</b></span>
+        </summary>
+        <div class="weather-details">
+          <div class="weather-facts">
+            <span>FEELS LIKE <b id="weatherFeels">--°C</b></span><span>RAIN CHANCE <b id="weatherRainToday">--%</b></span><span>WIND <b id="weatherWind">-- km/h</b></span>
+          </div>
+          <div class="weather-forecast" id="weatherForecast" aria-label="Five day weather forecast"></div>
+          <p class="weather-note">Forecast for the study-area centre; hill-country conditions can vary with elevation.</p>
+          <div class="weather-footer"><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Weather data: Open-Meteo</a><button type="button" id="weatherRefresh">Refresh</button></div>
+          <span class="weather-coord-note">Approx. centre 7.0741° N, 80.6655° E</span>
+        </div>
+      </details>
       <div class="hero-side-label">CENTRAL HIGHLANDS <span>·</span> SRI LANKA</div>
       <div class="hero-bottom"><span>01 — LANDSCAPE</span><span class="scroll-cue">SCROLL TO EXPLORE <b>↓</b></span><span>UP COUNTRY · SRI LANKA</span></div>
     </section>
@@ -147,5 +163,6 @@
 <script src="assets/data/research-analysis-data.js"></script>
   <script src="assets/data/attraction-content.js"></script>
   <script src="app.js?v=20261208-welcome"></script>
+  <script src="weather.js?v=20261208-panel"></script>
 </body>
 </html>
