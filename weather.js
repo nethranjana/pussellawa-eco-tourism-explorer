@@ -59,6 +59,8 @@
       const current = data.current;
       const [condition, sky, icon] = descriptions(current.weather_code);
       panel.dataset.sky = sky;
+      const hero = document.querySelector('.hero');
+      if (hero) hero.dataset.sky = sky;
       panel.dataset.state = 'ready';
       $('weatherIcon').textContent = icon;
       $('weatherIcon').setAttribute('aria-label', condition);
@@ -72,6 +74,8 @@
       renderDays(data.daily);
     } catch (error) {
       panel.dataset.state = 'error';
+      const hero = document.querySelector('.hero');
+      if (hero) hero.removeAttribute('data-sky');
       setText('weatherCondition', 'Forecast unavailable');
       setText('weatherUpdated', 'TRY AGAIN');
       const list = $('weatherForecast');
