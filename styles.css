@@ -212,3 +212,25 @@ body.welcome-open{overflow:hidden}
 /* Bridge map layers directly to the matching research notes. */
 .map-analysis-quicklink{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 18px;background:#e9ecdf;border-top:1px solid #d4dacd;color:#28372d}.map-analysis-kicker{display:block;color:#6f805e;font-size:8px;font-weight:700;letter-spacing:.15em}.map-analysis-quicklink p{margin:4px 0 0;color:#69786b;font-size:10px;line-height:1.5}.map-analysis-links{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}.map-analysis-link,.analysis-map-link{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:8px 11px;border:1px solid #6e8067;background:#25382e;color:#f5f3e9;text-decoration:none;font:600 9px/1.35 var(--body);cursor:pointer;transition:background .18s ease,border-color .18s ease}.map-analysis-link:hover,.analysis-map-link:hover{background:#3b5442;border-color:#bfcf9e}.analysis-map-link{margin-top:12px}.map-analysis-link:focus-visible,.analysis-map-link:focus-visible{outline:2px solid #bd8c52;outline-offset:2px}
 @media(max-width:760px){.map-analysis-quicklink{align-items:stretch;flex-direction:column;gap:9px;padding:12px}.map-analysis-links{justify-content:flex-start}.map-analysis-link{flex:1 1 145px;min-height:40px;font-size:10px}.analysis-map-link{width:100%;min-height:42px}.analysis-method-grid{grid-template-columns:1fr}}
+.frotoft-atlas{background:#111c24;color:#f2f0df;padding:clamp(64px,8vw,112px) 5.5%}
+.frotoft-atlas-inner{width:min(100%,1360px);margin:0 auto}
+.frotoft-atlas-heading{display:grid;grid-template-columns:1.1fr .75fr;gap:48px;align-items:end;margin-bottom:36px}
+.frotoft-atlas-heading h2{margin:17px 0 0;font:500 clamp(46px,6.5vw,84px)/.98 var(--display);letter-spacing:-.055em}
+.frotoft-atlas-heading h2 em{font-family:Georgia,serif;font-weight:400;color:#dcb675}
+.frotoft-atlas-heading>p{max-width:460px;margin:0 0 8px;color:#bec8c7;font:400 14px/1.7 var(--body)}
+.frotoft-map-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.frotoft-map-card{min-width:0;margin:0;background:#1a2932;border:1px solid rgba(231,236,220,.18);overflow:hidden}
+.frotoft-map-card>a{position:relative;display:block;aspect-ratio:16/9;background:#0d1821;overflow:hidden}
+.frotoft-map-card img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .35s ease,filter .35s ease}
+.frotoft-map-card>a:hover img,.frotoft-map-card>a:focus-visible img{transform:scale(1.025);filter:brightness(1.05)}
+.frotoft-map-card>a:focus-visible{outline:3px solid #dcb675;outline-offset:-3px}
+.frotoft-map-open{position:absolute;right:12px;bottom:12px;padding:8px 10px;background:rgba(12,22,29,.9);border:1px solid rgba(231,236,220,.35);color:#f2f0df;font-size:8px;font-weight:700;letter-spacing:.12em;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
+.frotoft-map-card>a:hover .frotoft-map-open,.frotoft-map-card>a:focus-visible .frotoft-map-open{opacity:1;transform:translateY(0)}
+.frotoft-map-card figcaption{padding:16px 18px 18px}
+.frotoft-map-card figcaption>span{font:700 8px/1.2 var(--font-mono,monospace);letter-spacing:.16em;color:#dcb675}
+.frotoft-map-card h3{margin:8px 0 5px;font:600 clamp(16px,1.5vw,20px)/1.3 var(--display);color:#f2f0df}
+.frotoft-map-card figcaption p{margin:0;color:#aebbb9;font-size:11px;line-height:1.6}
+.frotoft-atlas-note{margin:23px 0 0;padding:14px 16px;border-left:2px solid #dcb675;background:rgba(255,255,255,.045);color:#9eaead;font-size:10px;line-height:1.65}
+.frotoft-atlas-note strong{color:#e7dec1}
+@media(max-width:760px){.frotoft-atlas{padding:70px 6%}.frotoft-atlas-heading{grid-template-columns:1fr;gap:17px;margin-bottom:23px}.frotoft-atlas-heading>p{font-size:13px}.frotoft-map-gallery{grid-template-columns:1fr;gap:13px}.frotoft-map-card figcaption{padding:14px}.frotoft-map-open{opacity:1;transform:none;right:8px;bottom:8px;padding:7px 8px;font-size:7px}.frotoft-map-card h3{font-size:18px}.frotoft-map-card figcaption p{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.frotoft-map-card img,.frotoft-map-open{transition:none}}
