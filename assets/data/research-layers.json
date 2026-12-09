@@ -7379,6 +7379,77 @@
       "source_file": "PUSSELLAWA_TOURISM_HUBS_FINAL.geojson",
       "simplify_m": 0,
       "javascript": "assets/web/research/tourism-hubs-3.js"
+    },
+    "tourism-road-routes": {
+      "id": "tourism-road-routes",
+      "title": "Hub-to-attraction road distance",
+      "module": "access",
+      "style": "tourism-road-distance",
+      "url": "assets/data/pussellawa-tourism-roads-wgs84.geojson",
+      "popup": [
+        "site_name",
+        "network_km",
+        "access"
+      ],
+      "legend_items": [
+        {
+          "label": "0–5 km",
+          "color": "#2E7D32"
+        },
+        {
+          "label": ">5–10 km",
+          "color": "#FBC02D"
+        },
+        {
+          "label": ">10–20 km",
+          "color": "#F57C00"
+        },
+        {
+          "label": ">20 km",
+          "color": "#C62828"
+        }
+      ],
+      "legend_note": "Shortest mapped-road network distance; not travel time or confirmed road conditions.",
+      "source_file": "Pussellawa Tourism Road.geojson",
+      "source_crs": "EPSG:32644",
+      "web_crs": "EPSG:4326"
+    },
+    "gn-highgap-count": {
+      "id": "gn-highgap-count",
+      "title": "GN divisions · High Relative-GAP attraction count",
+      "module": "gap",
+      "style": "gn-highgap-count",
+      "url": "assets/data/pussellawa-gn-connectivity-wgs84.geojson",
+      "popup": [
+        "gn_name",
+        "attr_n",
+        "highgap_n",
+        "review_n",
+        "connected_n",
+        "planning_role"
+      ],
+      "legend_items": [
+        {
+          "label": "0 High-GAP attractions",
+          "color": "#E8ECE9"
+        },
+        {
+          "label": "1–2 High-GAP attractions",
+          "color": "#F6D77A"
+        },
+        {
+          "label": "3–4 High-GAP attractions",
+          "color": "#EF8C45"
+        },
+        {
+          "label": "5 or more High-GAP attractions",
+          "color": "#B73A3A"
+        }
+      ],
+      "legend_note": "Colours show High Relative-GAP attraction counts, not overall suitability or proven service absence.",
+      "source_file": "Gn Connnectivity Zone.geojson",
+      "source_crs": "EPSG:32644",
+      "web_crs": "EPSG:4326"
     }
   }
 }
